@@ -4,7 +4,8 @@
     "receipts": "Receipts",
     "scan": "Scan",
     "cards": "Cards",
-    "account": "Account"
+    "account": "Account",
+    "tickets": "Tickets"
   },
   "home": {
     "showCard": "Show a card",
@@ -47,7 +48,8 @@
     "title": "Scan",
     "prompt": "What would you like to scan?",
     "receipt": "Receipt",
-    "loyaltyCard": "Loyalty card"
+    "loyaltyCard": "Loyalty card",
+    "ticket": "Ticket"
   },
   "receipts": {
     "loading": "Loading receipts…",
@@ -361,6 +363,82 @@
     },
     "add": {
       "camera": "Scan with camera"
+    }
+  },
+  "tickets": {
+    "title": "Tickets",
+    "ticket": "Ticket",
+    "offline": "You appear to be offline. Your tickets still open; new ones show once you're connected.",
+    "error": "Could not load your tickets. Please try again.",
+    "emptyTitle": "No tickets yet",
+    "emptyMessage": "Add a ticket from a PDF, a screenshot or a Wallet pass, and have it ready at the door, even without a connection.",
+    "upcoming": "Upcoming",
+    "noUpcoming": "No upcoming events.",
+    "past": "Past ({{count}})",
+    "count_one": "{{count}} ticket",
+    "count_other": "{{count}} tickets",
+    "reading": "Reading your ticket…",
+    "readingHelp": "Dibby is reading the event, date, seat and barcode. This takes a moment.",
+    "readFailed": "Couldn't read this ticket",
+    "readFailedHelp": "Dibby couldn't find the event on this ticket. Fill it in yourself; the ticket's file is kept.",
+    "fillIn": "Fill in",
+    "gone": "This ticket is no longer there.",
+    "add": {
+      "title": "Add ticket",
+      "menu": "Add ticket",
+      "file": "Choose a file (PDF or Wallet pass)",
+      "photos": "Choose a screenshot or photo",
+      "typeIn": "Type it in",
+      "uploading": "Adding ticket…",
+      "failedTitle": "Couldn't add the ticket",
+      "errors": {
+        "offline": "Adding a ticket needs an internet connection.",
+        "tooLarge": "This file is too large. Tickets can be up to 10 MB.",
+        "unsupported": "This file isn't a PDF, picture or Wallet pass that Dibby can read.",
+        "unreadable": "This file couldn't be opened.",
+        "several": "This file holds several passes. Add them one at a time.",
+        "tooMany": "You have reached the maximum number of tickets.",
+        "failed": "Something went wrong. Please try again."
+      }
+    },
+    "detail": {
+      "venue": "Venue",
+      "doors": "Doors open",
+      "organiser": "Organiser",
+      "orderNumber": "Order number",
+      "receipt": "View the receipt",
+      "notes": "Notes",
+      "showFullScreen": "Shows the barcode full screen",
+      "openFile": "Show the ticket",
+      "fileOffline": "The ticket's file isn't on this phone yet. Connect once to keep it for the door.",
+      "noBarcode": "No barcode on this ticket.",
+      "section": "Section",
+      "row": "Row",
+      "seat": "Seat",
+      "edit": "Edit",
+      "delete": "Delete ticket",
+      "deleteTitle": "Delete this ticket?",
+      "deleteMessage": "The ticket and its file are removed from Dibby.",
+      "deleteOffline": "Deleting a ticket needs an internet connection.",
+      "deleteFailed": "The ticket couldn't be deleted. Please try again."
+    },
+    "form": {
+      "editTitle": "Edit ticket",
+      "save": "Save",
+      "eventName": "Event",
+      "starts": "Starts",
+      "seating": "Seat",
+      "holder": "Name on the ticket",
+      "barcode": "Barcode number",
+      "barcodeHelp": "Optional. Only for a ticket you type in yourself; a barcode read from a file is filled in for you.",
+      "addDate": "Add",
+      "removeDate": "Remove",
+      "invalidEventName": "Enter the event's name (up to 300 characters).",
+      "invalidText": "This is too long.",
+      "invalidDoors": "Doors can't open after the start.",
+      "invalidBarcode": "This number doesn't fit the barcode type.",
+      "saveOffline": "Saving needs an internet connection.",
+      "saveFailed": "The ticket couldn't be saved. Please try again."
     }
   },
   "account": {

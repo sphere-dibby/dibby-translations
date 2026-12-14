@@ -4,7 +4,8 @@
     "receipts": "Bonnetjes",
     "scan": "Scannen",
     "cards": "Pasjes",
-    "account": "Account"
+    "account": "Account",
+    "tickets": "Tickets"
   },
   "home": {
     "showCard": "Pasje laten zien",
@@ -47,7 +48,8 @@
     "title": "Scannen",
     "prompt": "Wat wil je scannen?",
     "receipt": "Bonnetje",
-    "loyaltyCard": "Klantenkaart"
+    "loyaltyCard": "Klantenkaart",
+    "ticket": "Ticket"
   },
   "receipts": {
     "loading": "Bonnetjes laden…",
@@ -361,6 +363,82 @@
     },
     "add": {
       "camera": "Scannen met camera"
+    }
+  },
+  "tickets": {
+    "title": "Tickets",
+    "ticket": "Ticket",
+    "offline": "Je lijkt offline te zijn. Je tickets openen nog steeds; nieuwe verschijnen zodra je verbinding hebt.",
+    "error": "Je tickets konden niet worden geladen. Probeer het opnieuw.",
+    "emptyTitle": "Nog geen tickets",
+    "emptyMessage": "Voeg een ticket toe vanuit een pdf, een screenshot of een Wallet-pas, en heb het klaar bij de ingang, ook zonder verbinding.",
+    "upcoming": "Binnenkort",
+    "noUpcoming": "Geen komende evenementen.",
+    "past": "Geweest ({{count}})",
+    "count_one": "{{count}} ticket",
+    "count_other": "{{count}} tickets",
+    "reading": "Ticket wordt gelezen…",
+    "readingHelp": "Dibby leest het evenement, de datum, je plaats en de barcode. Dit duurt even.",
+    "readFailed": "Dit ticket kon niet worden gelezen",
+    "readFailedHelp": "Dibby vond het evenement niet op dit ticket. Vul het zelf in; het bestand van het ticket blijft bewaard.",
+    "fillIn": "Invullen",
+    "gone": "Dit ticket is er niet meer.",
+    "add": {
+      "title": "Ticket toevoegen",
+      "menu": "Ticket toevoegen",
+      "file": "Kies een bestand (pdf of Wallet-pas)",
+      "photos": "Kies een screenshot of foto",
+      "typeIn": "Zelf invullen",
+      "uploading": "Ticket toevoegen…",
+      "failedTitle": "Ticket kon niet worden toegevoegd",
+      "errors": {
+        "offline": "Voor het toevoegen van een ticket is een internetverbinding nodig.",
+        "tooLarge": "Dit bestand is te groot. Tickets mogen maximaal 10 MB zijn.",
+        "unsupported": "Dit bestand is geen pdf, afbeelding of Wallet-pas die Dibby kan lezen.",
+        "unreadable": "Dit bestand kon niet worden geopend.",
+        "several": "Dit bestand bevat meerdere passen. Voeg ze een voor een toe.",
+        "tooMany": "Je hebt het maximale aantal tickets bereikt.",
+        "failed": "Er ging iets mis. Probeer het opnieuw."
+      }
+    },
+    "detail": {
+      "venue": "Locatie",
+      "doors": "Deuren open",
+      "organiser": "Organisator",
+      "orderNumber": "Bestelnummer",
+      "receipt": "Bon bekijken",
+      "notes": "Notities",
+      "showFullScreen": "Toont de barcode schermvullend",
+      "openFile": "Ticket tonen",
+      "fileOffline": "Het bestand van dit ticket staat nog niet op deze telefoon. Maak één keer verbinding om het voor de ingang te bewaren.",
+      "noBarcode": "Geen barcode op dit ticket.",
+      "section": "Vak",
+      "row": "Rij",
+      "seat": "Stoel",
+      "edit": "Wijzig",
+      "delete": "Ticket verwijderen",
+      "deleteTitle": "Dit ticket verwijderen?",
+      "deleteMessage": "Het ticket en het bestand worden uit Dibby verwijderd.",
+      "deleteOffline": "Voor het verwijderen van een ticket is een internetverbinding nodig.",
+      "deleteFailed": "Het ticket kon niet worden verwijderd. Probeer het opnieuw."
+    },
+    "form": {
+      "editTitle": "Ticket wijzigen",
+      "save": "Bewaar",
+      "eventName": "Evenement",
+      "starts": "Begint",
+      "seating": "Plaats",
+      "holder": "Naam op het ticket",
+      "barcode": "Barcodenummer",
+      "barcodeHelp": "Optioneel. Alleen voor een ticket dat je zelf invult; een barcode uit een bestand wordt voor je ingevuld.",
+      "addDate": "Toevoegen",
+      "removeDate": "Verwijderen",
+      "invalidEventName": "Vul de naam van het evenement in (maximaal 300 tekens).",
+      "invalidText": "Dit is te lang.",
+      "invalidDoors": "De deuren kunnen niet na de aanvang opengaan.",
+      "invalidBarcode": "Dit nummer past niet bij het barcodetype.",
+      "saveOffline": "Voor het bewaren is een internetverbinding nodig.",
+      "saveFailed": "Het ticket kon niet worden bewaard. Probeer het opnieuw."
     }
   },
   "account": {
