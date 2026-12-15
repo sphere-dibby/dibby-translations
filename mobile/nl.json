@@ -383,6 +383,18 @@
     "readFailedHelp": "Dibby vond het evenement niet op dit ticket. Vul het zelf in; het bestand van het ticket blijft bewaard.",
     "fillIn": "Invullen",
     "gone": "Dit ticket is er niet meer.",
+    "shopDelivery": {
+      "onItsWay": "Onderweg",
+      "onItsWayFrom": "Onderweg van {{shop}}",
+      "cancelled": "Ticket geannuleerd",
+      "remove": "Verwijder ticket",
+      "stop": "Stop leveringen van de winkel",
+      "stopFrom": "Stop leveringen van {{shop}}",
+      "stopMessage": "De winkel kan geen tickets voor deze bestelling meer sturen of wijzigen.",
+      "stopped": "Leveringen van de winkel gestopt",
+      "stopFailed": "De leveringen konden niet worden gestopt. Probeer het opnieuw.",
+      "stopOffline": "Maak verbinding met internet om leveringen te stoppen."
+    },
     "add": {
       "title": "Ticket toevoegen",
       "menu": "Ticket toevoegen",
