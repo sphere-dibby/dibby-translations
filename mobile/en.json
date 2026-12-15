@@ -387,6 +387,7 @@
       "onItsWay": "On its way",
       "onItsWayFrom": "On its way from {{shop}}",
       "cancelled": "Ticket cancelled",
+      "delivered": "Ticket delivered",
       "remove": "Remove ticket",
       "stop": "Stop shop deliveries",
       "stopFrom": "Stop deliveries from {{shop}}",
