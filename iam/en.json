@@ -197,7 +197,14 @@
       "api": "Full access to your Dibby account (Dibby apps only)",
       "payment": "See your saved payment methods and pay with them",
       "address": "See your saved addresses",
-      "push_receipts": "Add receipts to your Dibby account"
+      "push_receipts": "Add receipts to your Dibby account",
+      "tickets": "{0} can send you the tickets for this order"
+    }
+  },
+  "developer": {
+    "tickets": {
+      "label": "Send order tickets",
+      "hint": "Allows your app to ask customers for permission to send their tickets."
     }
   },
   "validation": {

@@ -197,7 +197,14 @@
       "api": "Vollständiger Zugriff auf Ihr Dibby-Konto (nur Dibby-Apps)",
       "payment": "Ihre gespeicherten Zahlungsmethoden sehen und damit bezahlen",
       "address": "Ihre gespeicherten Adressen sehen",
-      "push_receipts": "Belege zu Ihrem Dibby-Konto hinzufügen"
+      "push_receipts": "Belege zu Ihrem Dibby-Konto hinzufügen",
+      "tickets": "{0} kann Ihnen die Tickets für diese Bestellung senden"
+    }
+  },
+  "developer": {
+    "tickets": {
+      "label": "Tickets für Bestellungen senden",
+      "hint": "Ihre App kann Kunden um Erlaubnis bitten, ihnen ihre Tickets zu senden."
     }
   },
   "validation": {

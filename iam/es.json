@@ -197,7 +197,14 @@
       "api": "Acceso completo a tu cuenta de Dibby (solo apps de Dibby)",
       "payment": "Ver tus métodos de pago guardados y pagar con ellos",
       "address": "Ver tus direcciones guardadas",
-      "push_receipts": "Añadir recibos a tu cuenta de Dibby"
+      "push_receipts": "Añadir recibos a tu cuenta de Dibby",
+      "tickets": "{0} puede enviarte las entradas de este pedido"
+    }
+  },
+  "developer": {
+    "tickets": {
+      "label": "Enviar entradas de pedidos",
+      "hint": "Tu aplicación puede pedir permiso a los clientes para enviarles sus entradas."
     }
   },
   "validation": {
