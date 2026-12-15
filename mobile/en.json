@@ -724,5 +724,13 @@
       "body": "%1$@ at %2$@, %3$@. Tap for your ticket.",
       "bodyNoVenue": "%1$@ at %2$@. Tap for your ticket."
     }
+  },
+  "monthPicker": {
+    "title": "Go to a month",
+    "month": "Month",
+    "year": "Year",
+    "today": "Today",
+    "done": "Done",
+    "hint": "Choose a month and year"
   }
 }
