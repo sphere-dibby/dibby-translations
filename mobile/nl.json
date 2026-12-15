@@ -428,7 +428,8 @@
       "accountEmail": "Gebruikt e-mailadres",
       "passwordHint": "Log in met dit adres. Bewaar je wachtwoord in je wachtwoordmanager, niet in Dibby.",
       "copy": "Kopiëren",
-      "copied": "Gekopieerd"
+      "copied": "Gekopieerd",
+      "addToCalendar": "Zet in agenda"
     },
     "form": {
       "editTitle": "Ticket wijzigen",
@@ -455,7 +456,14 @@
       "invalidAccountEmail": "Dit is geen e-mailadres."
     },
     "inPlatform": "In {{platform}}",
-    "onPlatform": "In een andere app"
+    "onPlatform": "In een andere app",
+    "calendar": {
+      "show": "Agenda",
+      "list": "Lijst",
+      "previous": "Vorige maand",
+      "next": "Volgende maand",
+      "noEvents": "Geen tickets op deze dag."
+    }
   },
   "account": {
     "openPortal": "Portal openen",

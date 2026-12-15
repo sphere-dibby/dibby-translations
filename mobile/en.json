@@ -428,7 +428,8 @@
       "accountEmail": "Email address used",
       "passwordHint": "Sign in with this address. Keep your password in your password manager, not in Dibby.",
       "copy": "Copy",
-      "copied": "Copied"
+      "copied": "Copied",
+      "addToCalendar": "Add to Calendar"
     },
     "form": {
       "editTitle": "Edit ticket",
@@ -455,7 +456,14 @@
       "invalidAccountEmail": "This isn't an email address."
     },
     "inPlatform": "In {{platform}}",
-    "onPlatform": "In another app"
+    "onPlatform": "In another app",
+    "calendar": {
+      "show": "Calendar",
+      "list": "List",
+      "previous": "Previous month",
+      "next": "Next month",
+      "noEvents": "No tickets on this day."
+    }
   },
   "account": {
     "openPortal": "Open portal",
