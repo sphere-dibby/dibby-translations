@@ -197,7 +197,14 @@
       "api": "Volledige toegang tot je Dibby-account (alleen Dibby-apps)",
       "payment": "Je opgeslagen betaalmethoden zien en ermee betalen",
       "address": "Je opgeslagen adressen zien",
-      "push_receipts": "Bonnetjes toevoegen aan je Dibby-account"
+      "push_receipts": "Bonnetjes toevoegen aan je Dibby-account",
+      "tickets": "{0} kan je de tickets voor deze bestelling sturen"
+    }
+  },
+  "developer": {
+    "tickets": {
+      "label": "Tickets voor bestellingen sturen",
+      "hint": "Je app kan klanten om toestemming vragen om hun tickets te sturen."
     }
   },
   "validation": {
