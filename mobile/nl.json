@@ -724,5 +724,13 @@
       "body": "%1$@ om %2$@, %3$@. Tik voor je ticket.",
       "bodyNoVenue": "%1$@ om %2$@. Tik voor je ticket."
     }
+  },
+  "monthPicker": {
+    "title": "Naar een maand",
+    "month": "Maand",
+    "year": "Jaar",
+    "today": "Vandaag",
+    "done": "Klaar",
+    "hint": "Kies een maand en een jaar"
   }
 }
