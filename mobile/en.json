@@ -420,7 +420,15 @@
       "deleteTitle": "Delete this ticket?",
       "deleteMessage": "The ticket and its file are removed from Dibby.",
       "deleteOffline": "Deleting a ticket needs an internet connection.",
-      "deleteFailed": "The ticket couldn't be deleted. Please try again."
+      "deleteFailed": "The ticket couldn't be deleted. Please try again.",
+      "livesIn": "Your ticket is in {{platform}}. Open it there at the door.",
+      "livesElsewhere": "Your ticket is in another app or on a website.",
+      "openIn": "Open in {{platform}}",
+      "openLink": "Open the ticket page",
+      "accountEmail": "Email address used",
+      "passwordHint": "Sign in with this address. Keep your password in your password manager, not in Dibby.",
+      "copy": "Copy",
+      "copied": "Copied"
     },
     "form": {
       "editTitle": "Edit ticket",
@@ -438,8 +446,16 @@
       "invalidDoors": "Doors can't open after the start.",
       "invalidBarcode": "This number doesn't fit the barcode type.",
       "saveOffline": "Saving needs an internet connection.",
-      "saveFailed": "The ticket couldn't be saved. Please try again."
-    }
+      "saveFailed": "The ticket couldn't be saved. Please try again.",
+      "platformSection": "Where's the ticket?",
+      "platform": "App or website (e.g. Ticketmaster)",
+      "platformUrl": "Link",
+      "platformHelp": "For tickets that stay in an app, like ones with a changing barcode or that are released later. Never enter a password here.",
+      "invalidPlatformUrl": "Enter a web address that starts with https://.",
+      "invalidAccountEmail": "This isn't an email address."
+    },
+    "inPlatform": "In {{platform}}",
+    "onPlatform": "In another app"
   },
   "account": {
     "openPortal": "Open portal",
