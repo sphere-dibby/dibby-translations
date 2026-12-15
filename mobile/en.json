@@ -690,6 +690,16 @@
     "suggestionReady": {
       "title": "Receipt read again",
       "bodyGeneric": "Have a look at the suggested changes."
+    },
+    "ticketTomorrow": {
+      "title": "Tomorrow",
+      "body": "%1$@ at %2$@, %3$@. Tap for your ticket.",
+      "bodyNoVenue": "%1$@ at %2$@. Tap for your ticket."
+    },
+    "ticketToday": {
+      "title": "Today",
+      "body": "%1$@ at %2$@, %3$@. Tap for your ticket.",
+      "bodyNoVenue": "%1$@ at %2$@. Tap for your ticket."
     }
   }
 }
