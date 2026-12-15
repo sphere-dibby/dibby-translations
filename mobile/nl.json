@@ -420,7 +420,15 @@
       "deleteTitle": "Dit ticket verwijderen?",
       "deleteMessage": "Het ticket en het bestand worden uit Dibby verwijderd.",
       "deleteOffline": "Voor het verwijderen van een ticket is een internetverbinding nodig.",
-      "deleteFailed": "Het ticket kon niet worden verwijderd. Probeer het opnieuw."
+      "deleteFailed": "Het ticket kon niet worden verwijderd. Probeer het opnieuw.",
+      "livesIn": "Je ticket staat in {{platform}}. Open het daar bij de ingang.",
+      "livesElsewhere": "Je ticket staat in een andere app of op een website.",
+      "openIn": "Openen in {{platform}}",
+      "openLink": "Ticketpagina openen",
+      "accountEmail": "Gebruikt e-mailadres",
+      "passwordHint": "Log in met dit adres. Bewaar je wachtwoord in je wachtwoordmanager, niet in Dibby.",
+      "copy": "Kopiëren",
+      "copied": "Gekopieerd"
     },
     "form": {
       "editTitle": "Ticket wijzigen",
@@ -438,8 +446,16 @@
       "invalidDoors": "De deuren kunnen niet na de aanvang opengaan.",
       "invalidBarcode": "Dit nummer past niet bij het barcodetype.",
       "saveOffline": "Voor het bewaren is een internetverbinding nodig.",
-      "saveFailed": "Het ticket kon niet worden bewaard. Probeer het opnieuw."
-    }
+      "saveFailed": "Het ticket kon niet worden bewaard. Probeer het opnieuw.",
+      "platformSection": "Waar staat het ticket?",
+      "platform": "App of website (bijv. Ticketmaster)",
+      "platformUrl": "Link",
+      "platformHelp": "Voor tickets die in een app blijven, zoals met een wisselende barcode of die later vrijkomen. Vul hier nooit een wachtwoord in.",
+      "invalidPlatformUrl": "Vul een webadres in dat begint met https://.",
+      "invalidAccountEmail": "Dit is geen e-mailadres."
+    },
+    "inPlatform": "In {{platform}}",
+    "onPlatform": "In een andere app"
   },
   "account": {
     "openPortal": "Portal openen",
