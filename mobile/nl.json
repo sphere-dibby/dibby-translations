@@ -463,6 +463,16 @@
       "previous": "Vorige maand",
       "next": "Volgende maand",
       "noEvents": "Geen tickets op deze dag."
+    },
+    "reminders": {
+      "title": "Herinneringen",
+      "dayBefore": "De dag ervoor",
+      "sameDay": "Op de dag zelf",
+      "lead": "Voordat de deuren opengaan",
+      "hours_one": "%@ uur",
+      "hours_other": "%@ uur",
+      "footer": "Herinneringen komen als melding, met je ticket één tik verderop. Ze hebben hier hun eigen instelling, los van de meldingen over bonnetjes.",
+      "saveFailed": "De wijziging kon niet worden opgeslagen. Probeer het opnieuw."
     }
   },
   "account": {

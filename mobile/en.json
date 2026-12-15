@@ -463,6 +463,16 @@
       "previous": "Previous month",
       "next": "Next month",
       "noEvents": "No tickets on this day."
+    },
+    "reminders": {
+      "title": "Reminders",
+      "dayBefore": "The day before",
+      "sameDay": "On the day",
+      "lead": "Before the doors open",
+      "hours_one": "%@ hour",
+      "hours_other": "%@ hours",
+      "footer": "Reminders arrive as notifications with the ticket one tap away. They have their own setting here, apart from receipt notifications.",
+      "saveFailed": "Couldn't save the change. Try again."
     }
   },
   "account": {
