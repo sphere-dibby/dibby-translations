@@ -387,6 +387,7 @@
       "onItsWay": "Onderweg",
       "onItsWayFrom": "Onderweg van {{shop}}",
       "cancelled": "Ticket geannuleerd",
+      "delivered": "Ticket ontvangen",
       "remove": "Verwijder ticket",
       "stop": "Stop leveringen van de winkel",
       "stopFrom": "Stop leveringen van {{shop}}",
