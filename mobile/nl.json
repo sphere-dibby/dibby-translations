@@ -690,6 +690,16 @@
     "suggestionReady": {
       "title": "Bon opnieuw gelezen",
       "bodyGeneric": "Bekijk de voorgestelde wijzigingen."
+    },
+    "ticketTomorrow": {
+      "title": "Morgen",
+      "body": "%1$@ om %2$@, %3$@. Tik voor je ticket.",
+      "bodyNoVenue": "%1$@ om %2$@. Tik voor je ticket."
+    },
+    "ticketToday": {
+      "title": "Vandaag",
+      "body": "%1$@ om %2$@, %3$@. Tik voor je ticket.",
+      "bodyNoVenue": "%1$@ om %2$@. Tik voor je ticket."
     }
   }
 }
