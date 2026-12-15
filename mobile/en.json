@@ -383,6 +383,18 @@
     "readFailedHelp": "Dibby couldn't find the event on this ticket. Fill it in yourself; the ticket's file is kept.",
     "fillIn": "Fill in",
     "gone": "This ticket is no longer there.",
+    "shopDelivery": {
+      "onItsWay": "On its way",
+      "onItsWayFrom": "On its way from {{shop}}",
+      "cancelled": "Ticket cancelled",
+      "remove": "Remove ticket",
+      "stop": "Stop shop deliveries",
+      "stopFrom": "Stop deliveries from {{shop}}",
+      "stopMessage": "The shop can no longer send or change tickets for this order.",
+      "stopped": "Shop deliveries stopped",
+      "stopFailed": "Could not stop deliveries. Please try again.",
+      "stopOffline": "Connect to the internet to stop deliveries."
+    },
     "add": {
       "title": "Add ticket",
       "menu": "Add ticket",
