@@ -442,7 +442,11 @@
       "passwordHint": "Log in met dit adres. Bewaar je wachtwoord in je wachtwoordmanager, niet in Dibby.",
       "copy": "Kopiëren",
       "copied": "Gekopieerd",
-      "addToCalendar": "Zet in agenda"
+      "addToCalendar": "Zet in agenda",
+      "availableFrom": "Je tickets komen uit op {{date}}.",
+      "transferIn": "Doorsturen in {{platform}}",
+      "transferLink": "Een ticket doorsturen",
+      "transferHelp": "Stuur een ticket naar wie met je meegaat. Dat gaat in de app van de verkoper, niet in Dibby."
     },
     "form": {
       "editTitle": "Ticket wijzigen",
@@ -466,7 +470,9 @@
       "platformUrl": "Link",
       "platformHelp": "Voor tickets die in een app blijven, zoals met een wisselende barcode of die later vrijkomen. Vul hier nooit een wachtwoord in.",
       "invalidPlatformUrl": "Vul een webadres in dat begint met https://.",
-      "invalidAccountEmail": "Dit is geen e-mailadres."
+      "invalidAccountEmail": "Dit is geen e-mailadres.",
+      "availableFrom": "Tickets beschikbaar vanaf",
+      "invalidAvailableFrom": "Tickets kunnen niet na de aanvang uitkomen."
     },
     "inPlatform": "In {{platform}}",
     "onPlatform": "In een andere app",
@@ -485,8 +491,11 @@
       "hours_one": "%@ uur",
       "hours_other": "%@ uur",
       "footer": "Herinneringen komen als melding, met je ticket één tik verderop. Ze hebben hier hun eigen instelling, los van de meldingen over bonnetjes.",
-      "saveFailed": "De wijziging kon niet worden opgeslagen. Probeer het opnieuw."
-    }
+      "saveFailed": "De wijziging kon niet worden opgeslagen. Probeer het opnieuw.",
+      "ticketsAvailable": "Als tickets uitkomen",
+      "ticketsAvailableHelp": "Voor tickets in een app zoals Ticketmaster: een melding op de dag dat ze uitkomen, of een week voor de show als die dag nog niet bekend is."
+    },
+    "availableFrom": "Beschikbaar vanaf {{date}}"
   },
   "account": {
     "openPortal": "Portal openen",
