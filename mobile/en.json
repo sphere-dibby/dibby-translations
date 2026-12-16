@@ -442,7 +442,11 @@
       "passwordHint": "Sign in with this address. Keep your password in your password manager, not in Dibby.",
       "copy": "Copy",
       "copied": "Copied",
-      "addToCalendar": "Add to Calendar"
+      "addToCalendar": "Add to Calendar",
+      "availableFrom": "Your tickets come out on {{date}}.",
+      "transferIn": "Transfer in {{platform}}",
+      "transferLink": "Transfer a ticket",
+      "transferHelp": "Send a ticket to whoever is joining you. That happens in the seller's own app, not in Dibby."
     },
     "form": {
       "editTitle": "Edit ticket",
@@ -466,7 +470,9 @@
       "platformUrl": "Link",
       "platformHelp": "For tickets that stay in an app, like ones with a changing barcode or that are released later. Never enter a password here.",
       "invalidPlatformUrl": "Enter a web address that starts with https://.",
-      "invalidAccountEmail": "This isn't an email address."
+      "invalidAccountEmail": "This isn't an email address.",
+      "availableFrom": "Tickets available from",
+      "invalidAvailableFrom": "Tickets can't come out after the start."
     },
     "inPlatform": "In {{platform}}",
     "onPlatform": "In another app",
@@ -485,8 +491,11 @@
       "hours_one": "%@ hour",
       "hours_other": "%@ hours",
       "footer": "Reminders arrive as notifications with the ticket one tap away. They have their own setting here, apart from receipt notifications.",
-      "saveFailed": "Couldn't save the change. Try again."
-    }
+      "saveFailed": "Couldn't save the change. Try again.",
+      "ticketsAvailable": "When tickets come out",
+      "ticketsAvailableHelp": "For tickets in an app like Ticketmaster: a notification on the day they come out, or a week before the show when that day isn't known."
+    },
+    "availableFrom": "Available from {{date}}"
   },
   "account": {
     "openPortal": "Open portal",
