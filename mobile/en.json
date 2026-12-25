@@ -149,7 +149,7 @@
     },
     "check": {
       "title": "Is this right?",
-      "message": "Check the store, date and total Dibby read. A store you fix is remembered for your next receipts.",
+      "message": "Check the store, date and total Dibby read.",
       "confirm": "Looks right",
       "fix": "Fix",
       "failed": "That didn't work. Please try again."
