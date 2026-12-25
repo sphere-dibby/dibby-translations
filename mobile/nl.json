@@ -149,7 +149,7 @@
     },
     "check": {
       "title": "Klopt dit?",
-      "message": "Controleer de winkel, datum en het totaal dat Dibby las. Een winkel die je aanpast, onthoudt Dibby voor je volgende bonnetjes.",
+      "message": "Controleer de winkel, datum en het totaal dat Dibby las.",
       "confirm": "Klopt",
       "fix": "Aanpassen",
       "failed": "Dat lukte niet. Probeer het opnieuw."
